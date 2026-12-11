@@ -2,8 +2,6 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "www.waterheaterburlington.com" }], "destination": "https://waterheaterburlington.com/:path*", "permanent": true },
-
     { "source": "/areas-we-serve", "destination": "/locations", "permanent": true },
     { "source": "/areas-we-serve/burlington-nc", "destination": "/locations/water-heater-repair-and-replacement-services-in-burlington-nc", "permanent": true },
     { "source": "/areas-we-serve/graham-nc", "destination": "/locations/water-heater-repair-and-replacement-services-in-graham-nc", "permanent": true },
