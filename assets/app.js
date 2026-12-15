@@ -23,7 +23,7 @@
     var open = (['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].indexOf(wd) > -1 && hr >= 7 && hr < 19) || (wd === 'Sat' && hr >= 8 && hr < 16);
     $$('[data-status]').forEach(function (el) {
       el.classList.toggle('open', open);
-      el.querySelector('em').textContent = open ? 'Open now, call for same-day service' : (wd === 'Sun' ? 'Sunday: emergency calls only' : 'Closed now, call to book the next slot');
+      el.querySelector('em').textContent = open ? 'Open now, call to reach a local pro' : (wd === 'Sun' ? 'Sunday: emergency calls only' : 'Closed now, call when we open');
     });
   } catch (e) {}
 
@@ -85,7 +85,7 @@
       var tank = f === 'gas' ? gas + ' gallon gas tank' : f === 'heatpump' ? hp + ' gallon heat pump tank' : ele + ' gallon electric tank';
       $('.verdict', box).textContent = tank;
       $('.why', box).innerHTML = '<li>Tankless alternative: about <b>' + gpm + ' GPM</b> to run ' + bt + ' shower' + (bt > 1 ? 's' : '') + ' at once.</li>' +
-        '<li>' + (f === 'gas' ? 'Gas heats faster, so a smaller tank keeps up with more people.' : f === 'heatpump' ? 'Heat pump tanks recover slower, so we size them one step larger.' : 'Electric tanks recover slower than gas, so they are sized larger.') + '</li>' +
+        '<li>' + (f === 'gas' ? 'Gas heats faster, so a smaller tank keeps up with more people.' : f === 'heatpump' ? 'Heat pump tanks recover slower, so they are usually sized one step larger.' : 'Electric tanks recover slower than gas, so they are sized larger.') + '</li>' +
         '<li>Final sizing depends on your fixtures, tubs and space. We confirm it free on site.</li>';
     }
     seg(baths, run); seg(fuel, run); ppl.addEventListener('input', run); run();
@@ -96,7 +96,7 @@
     var cbs = $$('input[type=checkbox]', box), pr = $('.progress', box);
     function run() {
       var d = cbs.filter(function (c) { c.parentNode.classList.toggle('done', c.checked); return c.checked; }).length;
-      pr.textContent = d === cbs.length ? 'All done. Now call us and we will take it from here.' : d + ' of ' + cbs.length + ' steps done';
+      pr.textContent = d === cbs.length ? 'All done. Now call us and we will connect you with a local pro.' : d + ' of ' + cbs.length + ' steps done';
     }
     cbs.forEach(function (c) { c.addEventListener('change', run); }); run();
   });

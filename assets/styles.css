@@ -574,3 +574,23 @@ footer.site li{margin-bottom:2px}
 .glance dd a{color:#fff;font-weight:800;text-decoration:none;border-bottom:2px solid var(--flame)}
 .area-table td:first-child a{font-weight:800;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--flame)}
 @media print{.mbar,header.site,.topbar,.cta-mega,.marquee{display:none}}
+
+/* v5 referral: difficulty badges, warnings, steps, disclaimer */
+.diff{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:.28em .7em;border-radius:999px;vertical-align:middle;white-space:nowrap;line-height:1.3}
+h2 .diff{font-size:.42em;margin-left:.4em;letter-spacing:.06em;-webkit-text-fill-color:initial}
+.diff.easy{background:#dff6e7;color:#0d6b34}
+.diff.mid{background:#fff1cf;color:#8a5a00}
+.diff.hard{background:#ffe3d6;color:#b23a00}
+.diff.emer{background:#c81e1e;color:#fff}
+.diff-table td:nth-child(2){white-space:nowrap}
+.warn{margin:22px 0;padding:18px 20px;border-radius:16px;background:#fff1ef;border:1px solid #f4c2bd;border-left:6px solid #e0461f;color:var(--ink);font-size:1rem;line-height:1.6}
+.warn b{color:#b23a00}
+.warn a{font-weight:700}
+.warn.emer{background:#c81e1e;border-color:#c81e1e;color:#fff}
+.warn.emer b,.warn.emer a{color:#fff}
+ol.steps{counter-reset:st;list-style:none;padding:0;margin:18px 0}
+ol.steps li{counter-increment:st;position:relative;padding:4px 0 14px 52px}
+ol.steps li::before{content:counter(st);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--grad);color:#fff;font-weight:800;display:grid;place-items:center}
+footer.site .disclaimer{margin:26px 0 0;padding:16px 18px;border:1px solid rgba(255,255,255,.14);border-radius:14px;font-size:.86rem;line-height:1.6;color:#c3cad6}
+footer.site .disclaimer b{color:#fff}
+@media (max-width:600px){.diff-table td:nth-child(2){white-space:normal}}
